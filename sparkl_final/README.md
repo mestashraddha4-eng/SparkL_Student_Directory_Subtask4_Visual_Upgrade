@@ -2,7 +2,7 @@
 
 A browser-based prototype continuing the SparkL Student Directory from Subtasks 2 and 3. This update focuses on the multi-year student profile workflow and a restrained visual refinement.
 
-## Subtask 4: Multi-year student profile
+## Subtask 4: Multi-year student profile.
 
 - Selecting a directory result opens that learner's individual profile.
 - The profile shows the available personal/directory fields: student name, UID, centre, centre ID, and school grade where recorded.

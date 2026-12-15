@@ -1,0 +1,115 @@
+:root{--ink:#183332;--muted:#647674;--teal:#0f766e;--teal-dark:#115e59;--mint:#e8f4f1;--line:#dce7e4;--paper:#fff;--bg:#f4f7f6;--gold:#fff4dc;--shadow:0 12px 35px rgba(24,51,50,.07)}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.notice{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:10px 16px;background:var(--gold);color:#805516;font-size:13px}.notice strong{letter-spacing:.06em}.topbar{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(24px,calc((100% - 1120px)/2));}.brand{display:flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none}.brand-mark{width:40px;height:40px;border-radius:12px;background:var(--teal);color:white;display:grid;place-items:center;font-family:Georgia,serif;font-size:24px;font-weight:bold}.brand strong{display:block;font-family:Georgia,serif;font-size:19px}.brand small{display:block;font-size:9px;letter-spacing:.16em;color:var(--muted);margin-top:2px}.container{max-width:1120px;margin:42px auto;padding:0 22px;min-height:65vh}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:#193b38}h1{font-size:clamp(30px,4vw,42px);margin:0 0 8px}h2{font-size:25px;margin:0 0 18px}h3{font-size:20px;margin:0 0 14px}.subtitle{color:var(--muted);margin:0 0 28px}.panel,.profile-card,.year-card,.signin{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.toolbar{display:flex;gap:14px;align-items:end;flex-wrap:wrap;padding:20px;margin-bottom:16px}.field{display:flex;flex-direction:column;gap:7px;min-width:220px;flex:1}.field label{font-size:13px;font-weight:650;color:#526663}input,select{height:46px;border:1px solid #cbd9d5;border-radius:9px;padding:0 13px;background:#fff;color:var(--ink);font:inherit;outline:none}input:focus,select:focus{border-color:var(--teal);box-shadow:0 0 0 3px #0f766e20}.button{border:0;border-radius:9px;background:var(--teal);color:white;font-weight:650;padding:13px 18px;cursor:pointer;font:inherit}.button:hover{background:var(--teal-dark)}.button.secondary{background:#edf5f3;color:var(--teal-dark)}.count{color:var(--muted);font-size:13px;margin:16px 2px}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--shadow)}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:15px 17px;border-bottom:1px solid var(--line)}th{background:#f7faf9;color:#60736f;font-size:12px;letter-spacing:.04em;text-transform:uppercase}tr:last-child td{border-bottom:0}tbody tr:hover{background:#f6fbf9}.uid{font-weight:750;letter-spacing:.02em}.name-link{color:var(--teal-dark);font-weight:650;text-decoration:underline;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:0;font:inherit}.empty{padding:42px 20px;text-align:center;background:#fff;border:1px dashed #b8cbc5;border-radius:14px}.empty h3{margin-bottom:7px}.empty p{color:var(--muted);margin:0}.signin{max-width:760px;margin:44px auto;padding:42px 24px;text-align:center}.signin p{color:var(--muted);line-height:1.6}.signin .button{margin-top:12px}.back{display:inline-block;color:var(--teal-dark);font-weight:650;margin-bottom:20px;text-decoration:none}.profile-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:24px}.profile-head h1{font-size:34px}.meta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 30px}.meta{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}.meta span{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}.meta strong{font-size:15px}.year-card{padding:22px;margin:16px 0}.year-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}.pill{display:inline-block;background:var(--mint);color:var(--teal-dark);border-radius:99px;padding:6px 10px;font-size:12px;font-weight:700}.year-detail{color:var(--muted);font-size:13px;margin:4px 0 18px}.skill-table{width:100%;min-width:560px;border:1px solid var(--line);border-radius:10px;overflow:hidden}.skill-table th,.skill-table td{padding:12px}.not-entered{color:#778783;font-style:italic;font-size:13px}.status{font-size:13px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:22px max(24px,calc((100% - 1120px)/2));display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#7a8986;font-size:11px;letter-spacing:.08em}footer span{letter-spacing:0}@media(max-width:650px){.container{margin:28px auto}.topbar{padding:0 18px}.meta-grid{grid-template-columns:1fr}.toolbar{padding:16px}.field{min-width:100%}.signin{padding:32px 18px}.year-card{padding:16px}footer{padding:20px}}
+
+.centre-overview{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin:0 0 18px;box-shadow:var(--shadow)}
+.overview-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.overview-heading h2{font-family:inherit;font-size:17px;margin:0 0 4px}
+.overview-heading p{margin:0;color:var(--muted);font-size:13px}
+.overview-total{font-size:12px;color:var(--muted);white-space:nowrap}
+.centre-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.centre-card{display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-align:left;background:#f8fbfa;border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;color:var(--ink);font:inherit;min-width:0}
+.centre-card:hover,.centre-card.active{border-color:var(--teal);background:var(--mint)}
+.centre-card.active{box-shadow:inset 0 0 0 1px var(--teal)}
+.centre-card-name{font-size:12px;color:var(--muted);font-weight:650}
+.centre-card strong{font-size:25px;color:var(--teal-dark)}
+.centre-card small{font-size:11px;color:var(--muted)}
+.filter-status{font-size:12px;color:var(--teal-dark);margin:2px 2px 0;min-height:18px}
+@media(max-width:760px){.centre-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.overview-heading{align-items:flex-start;flex-direction:column}.centre-card{padding:11px}}
+
+/* Subtask 4 visual refinement: calm deep-teal atmosphere with restrained shimmer. */
+:root{--ink:#172f35;--muted:#647b80;--teal:#087f78;--teal-dark:#075e5a;--mint:#e5f5f1;--line:#d8e8e4;--paper:#ffffff;--bg:#edf4f3;--gold:#fff2d8;--shadow:0 16px 42px rgba(17,55,58,.09)}
+body{background:radial-gradient(ellipse at 12% 4%,rgba(22,160,145,.10),transparent 34%),radial-gradient(ellipse at 92% 18%,rgba(218,177,91,.11),transparent 28%),linear-gradient(145deg,#f2f7f5 0%,#eaf2f1 52%,#f6f5ef 100%);background-attachment:fixed}
+.topbar{background:rgba(255,255,255,.88);backdrop-filter:blur(14px);box-shadow:0 5px 24px rgba(23,63,64,.04)}
+.brand-mark{background:linear-gradient(145deg,#15988e,#075e5a);box-shadow:0 7px 18px rgba(8,127,120,.2)}
+h1,h2,h3{color:#173d3b}
+h1{background:linear-gradient(105deg,#173d3b 12%,#087f78 42%,#b18a45 54%,#173d3b 72%);background-size:220% auto;background-clip:text;-webkit-background-clip:text;color:transparent;animation:titleSheen 8s ease-in-out infinite}
+@keyframes titleSheen{0%,100%{background-position:0% center}50%{background-position:100% center}}
+.panel,.profile-card,.year-card,.signin,.centre-overview,.table-wrap{box-shadow:0 16px 42px rgba(17,55,58,.08)}
+.panel,.centre-overview,.year-card,.meta,.signin{border-color:rgba(193,218,211,.9)}
+.centre-card{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.centre-card:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(8,127,120,.10)}
+.centre-card.active{background:linear-gradient(135deg,#e5f5f1,#f8fbf8);box-shadow:inset 0 0 0 1px var(--teal),0 8px 22px rgba(8,127,120,.09)}
+.button{background:linear-gradient(135deg,#0b887f,#075e5a);box-shadow:0 6px 16px rgba(8,127,120,.13);transition:transform .18s ease,box-shadow .18s ease}
+.button:hover{transform:translateY(-1px);box-shadow:0 9px 20px rgba(8,127,120,.19)}
+.profile-page{animation:profileArrive .45s ease both}
+@keyframes profileArrive{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+.profile-uid{letter-spacing:.08em}
+.meta{background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(239,248,245,.94));transition:transform .2s ease}
+.meta:hover{transform:translateY(-2px)}
+.year-section-heading{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:30px 0 12px}
+.year-section-heading h2{margin:0}
+.eyebrow{font-size:10px;font-weight:800;letter-spacing:.16em;color:#0b8178;margin:0 0 6px}
+.year-count{font-size:12px;color:var(--muted);background:#e2f1ed;border:1px solid #cfe5df;border-radius:99px;padding:7px 11px;white-space:nowrap}
+.profile-years{position:relative;padding-left:17px}
+.profile-years:before{content:"";position:absolute;left:3px;top:12px;bottom:22px;width:2px;border-radius:2px;background:linear-gradient(#0b887f,#d5b36f,transparent)}
+.year-card{position:relative;margin:0 0 18px;padding:23px;background:linear-gradient(145deg,#fff 0%,#fbfefd 72%,#f3f8f5 100%);transition:transform .22s ease,box-shadow .22s ease}
+.year-card:before{content:"";position:absolute;left:-20px;top:29px;width:9px;height:9px;border-radius:50%;background:#0b887f;border:3px solid #eaf5f1;box-shadow:0 0 0 2px rgba(11,136,127,.18)}
+.year-card:hover{transform:translateY(-2px);box-shadow:0 19px 44px rgba(17,55,58,.12)}
+.year-top h3{margin:0;font-size:21px}
+.year-detail{line-height:1.55}
+.pill{box-shadow:inset 0 0 0 1px rgba(8,127,120,.07)}
+footer{background:rgba(255,255,255,.32)}
+@media(max-width:650px){.year-section-heading{align-items:flex-start;flex-direction:column}.profile-years{padding-left:14px}.year-card{padding:16px}.year-card:before{left:-17px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+/* Final usability improvements: clearer profile metadata, year separation, missing-data cues and small-screen support. */
+.meta strong{display:block;line-height:1.45;margin-bottom:4px;overflow-wrap:anywhere}
+.meta small{display:block;margin-top:2px;line-height:1.4}
+.year-card{border-left:4px solid rgba(8,127,120,.34)}
+.year-card+.year-card{margin-top:22px}
+.year-top{padding-bottom:12px;border-bottom:1px solid #e3eeeb;margin-bottom:12px}
+.not-entered{display:inline-block;padding:4px 8px;border:1px solid #e0e8e5;border-radius:7px;background:#f4f7f6;color:#687976;font-style:normal;font-size:12px;white-space:nowrap}
+.table-wrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.skill-table{min-width:540px}
+.back,.profile-head .button{min-height:42px}
+.back:focus-visible,.button:focus-visible,.name-link:focus-visible,.centre-card:focus-visible{outline:3px solid #d4a94f;outline-offset:3px}
+@media(max-width:650px){
+  .profile-head{gap:12px}
+  .profile-head>div{min-width:0}
+  .profile-head h1{font-size:clamp(26px,8vw,34px);overflow-wrap:anywhere}
+  .profile-head .button{width:100%}
+  .meta-grid{gap:9px}
+  .meta{padding:14px}
+  .year-card{overflow:hidden}
+  .year-top{align-items:flex-start}
+  .year-top h3{font-size:19px;overflow-wrap:anywhere}
+  .skill-table{min-width:520px}
+  .table-wrap:after{content:'Swipe horizontally to view all columns';display:block;padding:7px 10px;color:var(--muted);font-size:11px;background:#f7faf9;border-top:1px solid var(--line)}
+  .topbar{height:auto;min-height:70px;gap:10px}
+  #session-area{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}
+}
+@media(prefers-reduced-motion:reduce){.year-card,.meta,.centre-card,.button{transition:none!important}}
+
+/* Clearly visible profile refinements for Subtask 4 */
+.profile-page{max-width:100%;}
+.profile-head{padding:22px 24px;border-radius:18px;background:linear-gradient(115deg,#e0f2ee 0%,#f8fbf8 58%,#f8f0df 100%);border:1px solid #c8e1da;box-shadow:0 12px 28px rgba(15,94,89,.08)}
+.profile-head .pill{background:#d2eee7;color:#075e5a;letter-spacing:.06em}
+.profile-head h1{font-size:clamp(34px,4.2vw,46px);margin-top:8px}
+.profile-head .button.secondary{background:#075e5a;color:#fff;border-radius:12px;padding:14px 20px}
+.meta-grid{gap:16px}
+.meta{position:relative;overflow:hidden;padding:20px 18px 18px;border-radius:15px;background:linear-gradient(145deg,#fff 0%,#eef8f5 100%);box-shadow:0 8px 20px rgba(15,94,89,.07)}
+.meta:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(#0b887f,#d4ae61)}
+.meta span{font-size:12px;text-transform:uppercase;letter-spacing:.09em;font-weight:750;color:#55736e}
+.meta strong{font-size:17px;color:#163b39}
+.meta small{font-size:12px;color:#617a78}
+.year-section-heading{padding:16px 19px;margin:32px 0 16px;border-radius:14px;background:#e3f1ed;border:1px solid #cce2dc}
+.year-section-heading h2{font-size:27px}
+.year-count{background:#fff;color:#075e5a;font-weight:750}
+.profile-years{padding-left:24px}
+.profile-years:before{left:6px;width:3px;background:linear-gradient(#087f78 0%,#c4a45f 72%,#e7eeeb 100%)}
+.year-card{border:1px solid #c8ded8;border-left:6px solid #0b887f;border-radius:18px;padding:0;overflow:hidden;background:#fff;box-shadow:0 12px 28px rgba(17,55,58,.08)}
+.year-card:before{left:-25px;top:32px;width:11px;height:11px;background:#087f78;border:4px solid #e8f4f1}
+.year-top{padding:20px 23px 16px;margin:0;background:linear-gradient(100deg,#e4f3ef,#f7faf7 72%,#f8f1e3);border-bottom:1px solid #d7e8e2}
+.year-top h3{font-size:24px;color:#153e3b}
+.year-top .pill{background:#d1eee6;color:#075e5a}
+.year-detail{margin:0;padding:13px 23px;background:#fbfdfc;font-size:14px;font-weight:600;color:#4d6c68}
+.year-card .table-wrap{margin:0 18px 14px;width:calc(100% - 36px);box-shadow:none;border-radius:12px}
+.skill-table{min-width:560px}
+.skill-table th{background:#eaf4f1;color:#315d58;font-size:12px;padding:15px}
+.skill-table td{padding:15px;background:#fff}
+.skill-table tbody tr:nth-child(odd) td{background:#f7fbf9}
+.skill-table tbody tr:hover td{background:#eef7f4}
+.not-entered{background:#f1f3f2;border:1px dashed #b9c9c4;border-radius:999px;padding:5px 10px;color:#64736f;font-size:11px;font-weight:700;letter-spacing:.02em}
+.year-card>p:last-child{padding:0 22px 18px;margin:0;color:#607875;line-height:1.55}
+@media(max-width:650px){.profile-head{padding:18px}.meta-grid{gap:10px}.year-section-heading{padding:14px}.profile-years{padding-left:18px}.year-card{border-left-width:4px}.year-top{padding:17px}.year-detail{padding:12px 17px}.year-card .table-wrap{margin:0 10px 12px;width:calc(100% - 20px)}.skill-table{min-width:520px}}
